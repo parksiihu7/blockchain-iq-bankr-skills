@@ -1,0 +1,32 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Offline tests (no network, no wallet)
+        run: python3 tests/run_tests.py
+
+      - name: Live free endpoints and 402 challenges (no payment)
+        run: python3 tests/run_tests.py --live
+
+      - name: CLI smoke test without a wallet
+        run: |
+          python3 bin/biq catalog --search brief
+          python3 bin/biq sample > /dev/null
+          python3 bin/biq probe brief
+          python3 bin/biq doctor
