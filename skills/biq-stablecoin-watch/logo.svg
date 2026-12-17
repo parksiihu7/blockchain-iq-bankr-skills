@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="biq-stablecoin-watch">
+  <rect width="96" height="96" rx="20" fill="#155e75"/>
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="48" cy="48" r="26" /><path d="M40 40 H56 M40 48 H56 M48 40 V62" />
+  </g>
+</svg>

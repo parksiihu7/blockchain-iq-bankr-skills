@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biq-x402"
+version = "1.0.0"
+description = "Blockchain IQ x402 v2 client and Bankr skills package (standard library only)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Park Si-hu" }]
+keywords = ["x402", "blockchain-iq", "usdc", "base", "eip-3009", "bankr", "agent-skills"]
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://www.blockchainiq.co/api/x402/v1"
+
+[project.scripts]
+biq = "biq_x402.cli:main"
+
+[tool.setuptools]
+packages = ["biq_x402", "biq_x402.crypto"]

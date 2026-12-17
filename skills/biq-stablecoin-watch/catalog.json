@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "slug": "biq-stablecoin-watch",
+  "provider": "BIQ x402 skills",
+  "providerUrl": "https://www.blockchainiq.co/api/x402/v1",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "stablecoin_watch.py",
+    "language": "python",
+    "code": "python3 skills/biq-stablecoin-watch/scripts/stablecoin_watch.py --free-only\npython3 skills/biq-stablecoin-watch/scripts/stablecoin_watch.py --events"
+  },
+  "setup": [
+    "Clone the repository and read README.md",
+    "python3 tests/run_tests.py  (offline)",
+    "BIQ_PRIVATE_KEY in .env for $0.02 (+$0.02 with --events)",
+    "python3 skills/biq-stablecoin-watch/scripts/stablecoin_watch.py --free-only  ($0)"
+  ],
+  "install": {
+    "type": "external",
+    "provider": "BIQ x402 skills",
+    "command": "install the biq-stablecoin-watch skill from https://github.com/parksiihu7/blockchain-iq-bankr-skills/tree/main/skills/biq-stablecoin-watch",
+    "reference": null
+  }
+}

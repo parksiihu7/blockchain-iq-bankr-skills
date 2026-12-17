@@ -1,0 +1,752 @@
+{
+ "responses": [
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/stablecoins",
+   "requires_headers": [
+    "PAYMENT-SIGNATURE"
+   ],
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "payment-response": "eyJzdWNjZXNzIjp0cnVlLCJ0cmFuc2FjdGlvbiI6IjB4NDE5Y2I2MGI4OGZhYWNkNjQ4ZjI0YzYyZmFhOTEzYThkNzY5ZjNiYzE4MThhZWNkZjg5YTFkMmZlOGFhYTI5YyIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsInBheWVyIjoiMHgxOUU3RTM3NkU3QzIxM0I3RTdlN2U0NmNjNzBBNWREMDg2REFmZjJBIn0="
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "count": 2,
+    "classes": "netIssuance is mints minus burns by verified minter class: cctpV1 and cctpV2 are Circle's Cross-Chain Transfer Protocol token minters (USDC moving between chains), gateway is Circle Gateway, and unlabelled is every other minter or burner, meaning not CCTP or Gateway (it is not a claim that the address is Circle's). Classes come from Circle's published contract addresses only. Amounts are token units: USDC in dollars, EURC in euros as minted (no FX conversion).",
+    "data": [
+     {
+      "chain": "base",
+      "token": "USDC",
+      "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "asOfDay": "2026-10-16",
+      "asOfBlock": 52702926,
+      "asOfTime": "2026-10-16T23:59:59.000Z",
+      "totalSupply": 4404196677.184259,
+      "supplyChange": {
+       "d1": 12780680.900871,
+       "d7": -1642516.689717,
+       "d30": 165950306.263688
+      },
+      "netIssuance7d": {
+       "cctpV1": 106096655.279575,
+       "cctpV2": 51937268.779774,
+       "gateway": 17621254.510934,
+       "unlabelled": -177297695.26
+      },
+      "completeDays7d": 7,
+      "mints7d": 28546,
+      "burns7d": 20737,
+      "paused": false,
+      "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+      "lastUpgradeAt": "2023-12-14T18:34:07.000Z",
+      "roles": {
+       "masterMinter": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+       "blacklister": "0x1f2e3a640175d20ac31ed523b6733b977173e277",
+       "pauser": "0xd3571b3bc51cecff49194ad67afffc648d5e07b4",
+       "owner": "0x3abd6f64a422225e61e435bae41db12096106df7",
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "admin": "0x4fc7850364958d97b4d3f5a08f79db2493f8ca44"
+      },
+      "blacklist": {
+       "current": 503,
+       "complete": true,
+       "adds30d": 11,
+       "removes30d": 0
+      },
+      "lastControlEvent": {
+       "type": "MinterConfigured",
+       "block": 52699328,
+       "time": "2026-10-16T22:00:03.000Z",
+       "tx": "0xa3882486b33022b13418134cc5c02d6a7e0613ed86de8e31f36e86fab96edbed",
+       "subject": "0x880ad1d79c50f9fa0050cddad139e52e06b9c725"
+      },
+      "historyFrom": "2023-08-18",
+      "openGaps": 0,
+      "refreshedAt": "2026-10-17T01:16:14.106Z"
+     },
+     {
+      "chain": "ethereum",
+      "token": "EURC",
+      "contract": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+      "asOfDay": "2026-10-16",
+      "asOfBlock": 52702926,
+      "asOfTime": "2026-10-16T23:59:59.000Z",
+      "totalSupply": 412000000.5,
+      "supplyChange": {
+       "d1": -3200000.0,
+       "d7": -26400000.0,
+       "d30": 51000000.0
+      },
+      "netIssuance7d": {
+       "cctpV1": 1200000.0,
+       "cctpV2": -25000000.0,
+       "gateway": 0.0,
+       "unlabelled": -2600000.0
+      },
+      "completeDays7d": 7,
+      "mints7d": 28546,
+      "burns7d": 20737,
+      "paused": true,
+      "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+      "lastUpgradeAt": "2026-12-02T10:00:00.000Z",
+      "roles": {
+       "masterMinter": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+       "blacklister": "0x1f2e3a640175d20ac31ed523b6733b977173e277",
+       "pauser": "0xd3571b3bc51cecff49194ad67afffc648d5e07b4",
+       "owner": "0x3abd6f64a422225e61e435bae41db12096106df7",
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "admin": "0x4fc7850364958d97b4d3f5a08f79db2493f8ca44"
+      },
+      "blacklist": {
+       "current": 61,
+       "complete": true,
+       "adds30d": 14,
+       "removes30d": 1
+      },
+      "lastControlEvent": {
+       "type": "MinterConfigured",
+       "block": 52699328,
+       "time": "2026-10-16T22:00:03.000Z",
+       "tx": "0xa3882486b33022b13418134cc5c02d6a7e0613ed86de8e31f36e86fab96edbed",
+       "subject": "0x880ad1d79c50f9fa0050cddad139e52e06b9c725"
+      },
+      "historyFrom": "2023-08-18",
+      "openGaps": 1,
+      "refreshedAt": "2026-10-17T01:16:14.106Z"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/stablecoins",
+   "status": 402,
+   "headers": {
+    "content-type": "application/json",
+    "payment-required": "eyJ4NDAyVmVyc2lvbiI6MiwiZXJyb3IiOiJQYXltZW50IHJlcXVpcmVkIiwicmVzb3VyY2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuYmxvY2tjaGFpbmlxLmNvL2FwaS94NDAyL3YxL3N0YWJsZWNvaW5zIiwiZGVzY3JpcHRpb24iOiJQYXJhbWV0ZXItZnJlZSBDaXJjbGUgVVNEQyBhbmQgRVVSQyBzbmFwc2hvdCBvbiBFdGhlcmV1bSwgQmFzZSBhbmQgQXJiaXRydW0gZnJvbSB0aGUgdG9rZW4gY29udHJhY3RzOiB0b3RhbCBzdXBwbHksIDEvNy8zMC1kYXkgc3VwcGx5IGNoYW5nZSwgNy1kYXkgbmV0IGlzc3VhbmNlIHNwbGl0IENDVFAgLyBHYXRld2F5IC8gb3RoZXIgbWludGVycywgbWludCBhbmQgYnVybiBjb3VudHMsIHBhdXNlZCBmbGFnLCBpbXBsZW1lbnRhdGlvbiBhbmQgbGFzdCB1cGdyYWRlLCByb2xlIGhvbGRlcnMsIGJsYWNrbGlzdCBjb3VudCBhbmQgMzAtZGF5IGNoYW5nZXMsIGxhc3QgY29udHJvbCBldmVudC4gVXNlIHRvIHdhdGNoIHN0YWJsZWNvaW4gc3VwcGx5IGFuZCBmcmVlemUgcmlzay4gUmVmcmVzaGVkIGRhaWx5OyBuZXZlciBzb2xkIHN0YWxlLiBKU09OLCBubyBBUEkga2V5LiAkMC4wMiBwZXIgY2FsbC4gQmxvY2tjaGFpbiBJUS4iLCJtaW1lVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24iLCJzZXJ2aWNlTmFtZSI6IlVTREMgJiBFVVJDIFN1cHBseSBhbmQgQ29udHJvbCIsInRhZ3MiOlsic3RhYmxlY29pbnMiLCJ1c2RjIiwiZXVyYyIsImNpcmNsZSIsIm9uLWNoYWluIl19LCJhY2NlcHRzIjpbeyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsImFtb3VudCI6IjIwMDAwIiwiYXNzZXQiOiIweDgzMzU4OWZDRDZlRGI2RTA4ZjRjN0MzMkQ0ZjcxYjU0YmRBMDI5MTMiLCJwYXlUbyI6IjB4NjE3ZEE5MzgzZmJBNjdlODYxMzdCQzQ5MjRiOGI3RTQwMGZCN0M5ZSIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7Im5hbWUiOiJVU0QgQ29pbiIsInZlcnNpb24iOiIyIn19LHsic2NoZW1lIjoiZXhhY3QiLCJuZXR3b3JrIjoic29sYW5hOjVleWt0NFVzRnY4UDhOSmRUUkVwWTF2enFLcVpLdmRwIiwiYW1vdW50IjoiMjAwMDAiLCJhc3NldCI6IkVQakZXZGQ1QXVmcVNTcWVNMnFOMXh6eWJhcEM4RzR3RUdHa1p3eVREdDF2IiwicGF5VG8iOiJISkY4cVFXYmd3SE0zeXpWU25zR0R1cFRhWjJtZnBqd3d5elVmZ3F3dlpVdSIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7ImZlZVBheWVyIjoiQkVOckxvVWJuZHhvTk1VUzVKWEFwR010TnlrTGpGWFhpeE10cER3RFI5U1AifX0seyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJlaXAxNTU6MTM3IiwiYW1vdW50IjoiMjAwMDAiLCJhc3NldCI6IjB4M2M0OTljNTQyY0VGNUUzODExZTExOTJjZTcwZDhjQzAzZDVjMzM1OSIsInBheVRvIjoiMHg2MTdkQTkzODNmYkE2N2U4NjEzN0JDNDkyNGI4YjdFNDAwZkI3QzllIiwibWF4VGltZW91dFNlY29uZHMiOjMwMCwiZXh0cmEiOnsibmFtZSI6IlVTRCBDb2luIiwidmVyc2lvbiI6IjIifX1dLCJleHRlbnNpb25zIjp7ImJhemFhciI6eyJpbmZvIjp7ImlucHV0Ijp7InR5cGUiOiJodHRwIiwicXVlcnlQYXJhbXMiOnt9LCJtZXRob2QiOiJHRVQifSwib3V0cHV0Ijp7InR5cGUiOiJqc29uIiwiZXhhbXBsZSI6eyJzb3VyY2UiOiJCbG9ja2NoYWluIElRIiwiZGlzY2xhaW1lciI6Ik1hcmtldCBkYXRhIGFuZCBhbmFseXNpcywgbm90IGludmVzdG1lbnQgYWR2aWNlLiIsInRlcm1zIjoiaHR0cHM6Ly93d3cuYmxvY2tjaGFpbmlxLmNvL3Rlcm1zIiwiY291bnQiOjEsImNsYXNzZXMiOiJuZXRJc3N1YW5jZSBpcyBtaW50cyBtaW51cyBidXJucyBieSB2ZXJpZmllZCBtaW50ZXIgY2xhc3M6IGNjdHBWMSBhbmQgY2N0cFYyIGFyZSBDaXJjbGUncyBDcm9zcy1DaGFpbiBUcmFuc2ZlciBQcm90b2NvbCB0b2tlbiBtaW50ZXJzIChVU0RDIG1vdmluZyBiZXR3ZWVuIGNoYWlucyksIGdhdGV3YXkgaXMgQ2lyY2xlIEdhdGV3YXksIGFuZCB1bmxhYmVsbGVkIGlzIGV2ZXJ5IG90aGVyIG1pbnRlciBvciBidXJuZXIsIG1lYW5pbmcgbm90IENDVFAgb3IgR2F0ZXdheSAoaXQgaXMgbm90IGEgY2xhaW0gdGhhdCB0aGUgYWRkcmVzcyBpcyBDaXJjbGUncykuIENsYXNzZXMgY29tZSBmcm9tIENpcmNsZSdzIHB1Ymxpc2hlZCBjb250cmFjdCBhZGRyZXNzZXMgb25seS4gQW1vdW50cyBhcmUgdG9rZW4gdW5pdHM6IFVTREMgaW4gZG9sbGFycywgRVVSQyBpbiBldXJvcyBhcyBtaW50ZWQgKG5vIEZYIGNvbnZlcnNpb24pLiIsImRhdGEiOlt7ImNoYWluIjoiYmFzZSIsInRva2VuIjoiVVNEQyIsImNvbnRyYWN0IjoiMHg4MzM1ODlmY2Q2ZWRiNmUwOGY0YzdjMzJkNGY3MWI1NGJkYTAyOTEzIiwiYXNPZkRheSI6IjIwMjYtMTAtMTYiLCJhc09mQmxvY2siOjUyNzAyOTI2LCJhc09mVGltZSI6IjIwMjYtMTAtMTZUMjM6NTk6NTkuMDAwWiIsInRvdGFsU3VwcGx5Ijo0NDA0MTk2Njc3LjE4NDI1OSwic3VwcGx5Q2hhbmdlIjp7ImQxIjoxMjc4MDY4MC45MDA4NzEsImQ3IjotMTY0MjUxNi42ODk3MTcsImQzMCI6MTY1OTUwMzA2LjI2MzY4OH0sIm5ldElzc3VhbmNlN2QiOnsiY2N0cFYxIjoxMDYwOTY2NTUuMjc5NTc1LCJjY3RwVjIiOjUxOTM3MjY4Ljc3OTc3NCwiZ2F0ZXdheSI6MTc2MjEyNTQuNTEwOTM0LCJ1bmxhYmVsbGVkIjotMTc3Mjk3Njk1LjI2fSwiY29tcGxldGVEYXlzN2QiOjcsIm1pbnRzN2QiOjI4NTQ2LCJidXJuczdkIjoyMDczNywicGF1c2VkIjpmYWxzZSwiaW1wbGVtZW50YXRpb24iOiIweDJjZTYzMTFkZGFlNzA4ODI5YmMwNzg0Yzk2N2I3ZDc3ZDE5ZmQ3NzkiLCJsYXN0VXBncmFkZUF0IjoiMjAyMy0xMi0xNFQxODozNDowNy4wMDBaIiwicm9sZXMiOnsibWFzdGVyTWludGVyIjoiMHgyMjMwMzkzZWRhZDAyOTliN2U3YjU5ZjIwYWE4NTZjZDFiZWQ1MmUxIiwiYmxhY2tsaXN0ZXIiOiIweDFmMmUzYTY0MDE3NWQyMGFjMzFlZDUyM2I2NzMzYjk3NzE3M2UyNzciLCJwYXVzZXIiOiIweGQzNTcxYjNiYzUxY2VjZmY0OTE5NGFkNjdhZmZmYzY0OGQ1ZTA3YjQiLCJvd25lciI6IjB4M2FiZDZmNjRhNDIyMjI1ZTYxZTQzNWJhZTQxZGIxMjA5NjEwNmRmNyIsInJlc2N1ZXIiOiIweDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAiLCJhZG1pbiI6IjB4NGZjNzg1MDM2NDk1OGQ5N2I0ZDNmNWEwOGY3OWRiMjQ5M2Y4Y2E0NCJ9LCJibGFja2xpc3QiOnsiY3VycmVudCI6NTAzLCJjb21wbGV0ZSI6dHJ1ZSwiYWRkczMwZCI6MTEsInJlbW92ZXMzMGQiOjB9LCJsYXN0Q29udHJvbEV2ZW50Ijp7InR5cGUiOiJNaW50ZXJDb25maWd1cmVkIiwiYmxvY2siOjUyNjk5MzI4LCJ0aW1lIjoiMjAyNi0xMC0xNlQyMjowMDowMy4wMDBaIiwidHgiOiIweGEzODgyNDg2YjMzMDIyYjEzNDE4MTM0Y2M1YzAyZDZhN2UwNjEzZWQ4NmRlOGUzMWYzNmU4NmZhYjk2ZWRiZWQiLCJzdWJqZWN0IjoiMHg4ODBhZDFkNzljNTBmOWZhMDA1MGNkZGFkMTM5ZTUyZTA2YjljNzI1In0sImhpc3RvcnlGcm9tIjoiMjAyMy0wOC0xOCIsIm9wZW5HYXBzIjowLCJyZWZyZXNoZWRBdCI6IjIwMjYtMTAtMTdUMDE6MTY6MTQuMTA2WiJ9XX19fSwic2NoZW1hIjp7IiRzY2hlbWEiOiJodHRwczovL2pzb24tc2NoZW1hLm9yZy9kcmFmdC8yMDIwLTEyL3NjaGVtYSIsInR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImlucHV0Ijp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7InR5cGUiOnsidHlwZSI6InN0cmluZyIsImNvbnN0IjoiaHR0cCJ9LCJtZXRob2QiOnsidHlwZSI6InN0cmluZyIsImVudW0iOlsiR0VUIl19LCJxdWVyeVBhcmFtcyI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6e319fSwicmVxdWlyZWQiOlsidHlwZSIsIm1ldGhvZCJdLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2V9LCJvdXRwdXQiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsidHlwZSI6eyJ0eXBlIjoic3RyaW5nIn0sImV4YW1wbGUiOnsidHlwZSI6Im9iamVjdCJ9fSwicmVxdWlyZWQiOlsidHlwZSJdfX0sInJlcXVpcmVkIjpbImlucHV0Il19fX19"
+   },
+   "body": {
+    "error": "Payment required. Pay the PAYMENT-REQUIRED header with an x402 client and retry.",
+    "catalog": "https://www.blockchainiq.co/api/x402/v1",
+    "price": "$0.02"
+   },
+   "repeatable": true
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/stablecoins/events",
+   "requires_headers": [
+    "PAYMENT-SIGNATURE"
+   ],
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "payment-response": "eyJzdWNjZXNzIjp0cnVlLCJ0cmFuc2FjdGlvbiI6IjB4ZGRiNjQwNjJlNzUwZWIyMDRhMjhlNGVjMWI0YjlhYzY4YmQzNDNiYzg1NjZiZmEzNzJkODVlN2FhMzdlOTU2OSIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsInBheWVyIjoiMHgxOUU3RTM3NkU3QzIxM0I3RTdlN2U0NmNjNzBBNWREMDg2REFmZjJBIn0="
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "count": 3,
+    "gapCount": 0,
+    "data": {
+     "since": "2026-09-17",
+     "until": "2026-10-16",
+     "filters": {
+      "chain": null,
+      "token": null,
+      "type": null
+     },
+     "events": [
+      {
+       "chain": "base",
+       "token": "USDC",
+       "type": "minter",
+       "event": "MinterConfigured",
+       "block": 52699328,
+       "logIndex": 395,
+       "time": "2026-10-16T22:00:03.000Z",
+       "day": "2026-10-16",
+       "tx": "0xa3882486b33022b13418134cc5c02d6a7e0613ed86de8e31f36e86fab96edbed",
+       "blockHash": "0xb4828248e9ca00493afd99d4428208337193cb275ef2b480c6178727a676f56b",
+       "subject": "0x880ad1d79c50f9fa0050cddad139e52e06b9c725",
+       "previous": null,
+       "allowance": 189436494.281928
+      },
+      {
+       "chain": "ethereum",
+       "token": "EURC",
+       "type": "pause",
+       "event": "Paused",
+       "block": 21456677,
+       "logIndex": 12,
+       "time": "2026-12-15T09:12:44.000Z",
+       "day": "2026-12-15",
+       "tx": "0xabababababababababababababababababababababababababababababababab",
+       "blockHash": "0xcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+       "subject": null,
+       "previous": null,
+       "allowance": null
+      },
+      {
+       "chain": "base",
+       "token": "USDC",
+       "type": "blacklist",
+       "event": "Blacklisted",
+       "block": 52711234,
+       "logIndex": 5,
+       "time": "2026-12-14T22:03:01.000Z",
+       "day": "2026-12-14",
+       "tx": "0xefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef",
+       "blockHash": "0x1212121212121212121212121212121212121212121212121212121212121212",
+       "subject": "0x880ad1d79c50f9fa0050cddad139e52e06b9c725",
+       "previous": null,
+       "allowance": null
+      }
+     ],
+     "nextCursor": null,
+     "gaps": []
+    }
+   }
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/stablecoins/events",
+   "status": 402,
+   "headers": {
+    "content-type": "application/json",
+    "payment-required": "eyJ4NDAyVmVyc2lvbiI6MiwiZXJyb3IiOiJQYXltZW50IHJlcXVpcmVkIiwicmVzb3VyY2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuYmxvY2tjaGFpbmlxLmNvL2FwaS94NDAyL3YxL3N0YWJsZWNvaW5zL2V2ZW50cyIsImRlc2NyaXB0aW9uIjoiQ2lyY2xlIFVTREMgYW5kIEVVUkMgY29udHJvbCBldmVudHMgb24gRXRoZXJldW0sIEJhc2UgYW5kIEFyYml0cnVtLCBuZXdlc3QgZmlyc3Q6IGJsYWNrbGlzdGluZ3MgYW5kIHJldmVyc2FscywgcGF1c2VzLCBtaW50ZXIgYWxsb3dhbmNlcywgcm9sZSBjaGFuZ2VzIGFuZCBwcm94eSB1cGdyYWRlcywgZWFjaCB3aXRoIGJsb2NrLCB0aW1lLCB0cmFuc2FjdGlvbiBhbmQgYWRkcmVzcy4gU2luY2UgYSBkYXRlICh1cCB0byA5MCBkYXlzIGJhY2spLCBmaWx0ZXIgYnkgY2hhaW4sIHRva2VuIGFuZCB0eXBlLCA1MDAgYSBwYWdlLiBVc2UgdG8gbW9uaXRvciBmcmVlemVzIGFuZCBpc3N1ZXIgY29udHJvbCBhY3Rpb25zLiBGcm9tIHRoZSBjb250cmFjdHMnIG93biBsb2dzLCByZWZyZXNoZWQgZGFpbHkuIEpTT04sIG5vIEFQSSBrZXkuICQwLjAyIHBlciBjYWxsLiBCbG9ja2NoYWluIElRLiIsIm1pbWVUeXBlIjoiYXBwbGljYXRpb24vanNvbiIsInNlcnZpY2VOYW1lIjoiVVNEQyAmIEVVUkMgQmxhY2tsaXN0IEV2ZW50cyIsInRhZ3MiOlsic3RhYmxlY29pbnMiLCJ1c2RjIiwiYmxhY2tsaXN0IiwiY2lyY2xlIiwib24tY2hhaW4iXX0sImFjY2VwdHMiOlt7InNjaGVtZSI6ImV4YWN0IiwibmV0d29yayI6ImVpcDE1NTo4NDUzIiwiYW1vdW50IjoiMjAwMDAiLCJhc3NldCI6IjB4ODMzNTg5ZkNENmVEYjZFMDhmNGM3QzMyRDRmNzFiNTRiZEEwMjkxMyIsInBheVRvIjoiMHg2MTdkQTkzODNmYkE2N2U4NjEzN0JDNDkyNGI4YjdFNDAwZkI3QzllIiwibWF4VGltZW91dFNlY29uZHMiOjMwMCwiZXh0cmEiOnsibmFtZSI6IlVTRCBDb2luIiwidmVyc2lvbiI6IjIifX0seyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJzb2xhbmE6NWV5a3Q0VXNGdjhQOE5KZFRSRXBZMXZ6cUtxWkt2ZHAiLCJhbW91bnQiOiIyMDAwMCIsImFzc2V0IjoiRVBqRldkZDVBdWZxU1NxZU0ycU4xeHp5YmFwQzhHNHdFR0drWnd5VER0MXYiLCJwYXlUbyI6IkhKRjhxUVdiZ3dITTN5elZTbnNHRHVwVGFaMm1mcGp3d3l6VWZncXd2WlV1IiwibWF4VGltZW91dFNlY29uZHMiOjMwMCwiZXh0cmEiOnsiZmVlUGF5ZXIiOiJCRU5yTG9VYm5keG9OTVVTNUpYQXBHTXROeWtMakZYWGl4TXRwRHdEUjlTUCJ9fSx7InNjaGVtZSI6ImV4YWN0IiwibmV0d29yayI6ImVpcDE1NToxMzciLCJhbW91bnQiOiIyMDAwMCIsImFzc2V0IjoiMHgzYzQ5OWM1NDJjRUY1RTM4MTFlMTE5MmNlNzBkOGNDMDNkNWMzMzU5IiwicGF5VG8iOiIweDYxN2RBOTM4M2ZiQTY3ZTg2MTM3QkM0OTI0YjhiN0U0MDBmQjdDOWUiLCJtYXhUaW1lb3V0U2Vjb25kcyI6MzAwLCJleHRyYSI6eyJuYW1lIjoiVVNEIENvaW4iLCJ2ZXJzaW9uIjoiMiJ9fV0sImV4dGVuc2lvbnMiOnsiYmF6YWFyIjp7ImluZm8iOnsiaW5wdXQiOnsidHlwZSI6Imh0dHAiLCJxdWVyeVBhcmFtcyI6eyJzaW5jZSI6IjIwMjYtMDktMTciLCJ0eXBlIjoiYmxhY2tsaXN0In0sIm1ldGhvZCI6IkdFVCJ9LCJvdXRwdXQiOnsidHlwZSI6Impzb24iLCJleGFtcGxlIjp7InNvdXJjZSI6IkJsb2NrY2hhaW4gSVEiLCJkaXNjbGFpbWVyIjoiTWFya2V0IGRhdGEgYW5kIGFuYWx5c2lzLCBub3QgaW52ZXN0bWVudCBhZHZpY2UuIiwidGVybXMiOiJodHRwczovL3d3dy5ibG9ja2NoYWluaXEuY28vdGVybXMiLCJjb3VudCI6MSwiZ2FwQ291bnQiOjAsImRhdGEiOnsic2luY2UiOiIyMDI2LTA5LTE3IiwidW50aWwiOiIyMDI2LTEwLTE2IiwiZmlsdGVycyI6eyJjaGFpbiI6bnVsbCwidG9rZW4iOm51bGwsInR5cGUiOm51bGx9LCJldmVudHMiOlt7ImNoYWluIjoiYmFzZSIsInRva2VuIjoiVVNEQyIsInR5cGUiOiJtaW50ZXIiLCJldmVudCI6Ik1pbnRlckNvbmZpZ3VyZWQiLCJibG9jayI6NTI2OTkzMjgsImxvZ0luZGV4IjozOTUsInRpbWUiOiIyMDI2LTEwLTE2VDIyOjAwOjAzLjAwMFoiLCJkYXkiOiIyMDI2LTEwLTE2IiwidHgiOiIweGEzODgyNDg2YjMzMDIyYjEzNDE4MTM0Y2M1YzAyZDZhN2UwNjEzZWQ4NmRlOGUzMWYzNmU4NmZhYjk2ZWRiZWQiLCJibG9ja0hhc2giOiIweGI0ODI4MjQ4ZTljYTAwNDkzYWZkOTlkNDQyODIwODMzNzE5M2NiMjc1ZWYyYjQ4MGM2MTc4NzI3YTY3NmY1NmIiLCJzdWJqZWN0IjoiMHg4ODBhZDFkNzljNTBmOWZhMDA1MGNkZGFkMTM5ZTUyZTA2YjljNzI1IiwicHJldmlvdXMiOm51bGwsImFsbG93YW5jZSI6MTg5NDM2NDk0LjI4MTkyOH1dLCJuZXh0Q3Vyc29yIjpudWxsLCJnYXBzIjpbXX19fX0sInNjaGVtYSI6eyIkc2NoZW1hIjoiaHR0cHM6Ly9qc29uLXNjaGVtYS5vcmcvZHJhZnQvMjAyMC0xMi9zY2hlbWEiLCJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpbnB1dCI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJ0eXBlIjp7InR5cGUiOiJzdHJpbmciLCJjb25zdCI6Imh0dHAifSwibWV0aG9kIjp7InR5cGUiOiJzdHJpbmciLCJlbnVtIjpbIkdFVCJdfSwicXVlcnlQYXJhbXMiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsic2luY2UiOnsidHlwZSI6InN0cmluZyIsInBhdHRlcm4iOiJeWzAtOV17NH0tWzAtOV17Mn0tWzAtOV17Mn0kIiwiZGVzY3JpcHRpb24iOiJGaXJzdCBVVEMgZGF5LCBhdCBtb3N0IDkwIGRheXMgYWdvOyBkZWZhdWx0IDMwIGRheXMgYWdvIn0sImNoYWluIjp7InR5cGUiOiJzdHJpbmciLCJlbnVtIjpbImV0aGVyZXVtIiwiYmFzZSIsImFyYml0cnVtIl19LCJ0b2tlbiI6eyJ0eXBlIjoic3RyaW5nIiwiZW51bSI6WyJVU0RDIiwiRVVSQyJdfSwidHlwZSI6eyJ0eXBlIjoic3RyaW5nIiwiZW51bSI6WyJibGFja2xpc3QiLCJwYXVzZSIsIm1pbnRlciIsInJvbGUiLCJ1cGdyYWRlIl0sImRlc2NyaXB0aW9uIjoiYmxhY2tsaXN0IChCbGFja2xpc3RlZCwgVW5CbGFja2xpc3RlZCksIHBhdXNlLCBtaW50ZXIgKE1pbnRlckNvbmZpZ3VyZWQsIE1pbnRlclJlbW92ZWQpLCByb2xlIChyb2xlIGhvbGRlciBjaGFuZ2VzKSwgdXBncmFkZSAoVXBncmFkZWQsIEFkbWluQ2hhbmdlZCkifSwiY3Vyc29yIjp7InR5cGUiOiJzdHJpbmciLCJkZXNjcmlwdGlvbiI6Im5leHRDdXJzb3IgZnJvbSB0aGUgcHJldmlvdXMgcGFnZSJ9fX19LCJyZXF1aXJlZCI6WyJ0eXBlIiwibWV0aG9kIl0sImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZX0sIm91dHB1dCI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJ0eXBlIjp7InR5cGUiOiJzdHJpbmcifSwiZXhhbXBsZSI6eyJ0eXBlIjoib2JqZWN0In19LCJyZXF1aXJlZCI6WyJ0eXBlIl19fSwicmVxdWlyZWQiOlsiaW5wdXQiXX19fX0="
+   },
+   "body": {
+    "error": "Payment required. Pay the PAYMENT-REQUIRED header with an x402 client and retry.",
+    "catalog": "https://www.blockchainiq.co/api/x402/v1",
+    "price": "$0.02"
+   },
+   "repeatable": true
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/free/dashboards/stablecoin-peg-and-rlusd",
+   "status": 200,
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "panelCount": 4,
+    "data": {
+     "dashboard": {
+      "slug": "stablecoin-peg-and-rlusd",
+      "title": "Stablecoin Peg and RLUSD",
+      "blurb": "Ripple's RLUSD stablecoin supply on the XRP Ledger and Ethereum, read from the chains themselves, and Blockchain IQ's daily peg check of the stablecoins on its master list: how many hold their peg, which are on watch or off it, and how that count has moved since the check began.",
+      "free": true,
+      "attribution": "Sources: XRP Ledger and Ethereum chain state read by Blockchain IQ (RLUSD supply); Blockchain IQ's own daily stablecoin peg check. Free: Blockchain IQ asks nothing in exchange."
+     },
+     "panels": [
+      {
+       "panelSlug": "rlusd-supply-by-chain",
+       "title": "RLUSD supply: XRP Ledger and Ethereum",
+       "subtitle": "Ripple's RLUSD stablecoin in existence at each UTC day's close, read from the chains themselves: the XRP Ledger issuer's obligations and Ethereum's total supply, in RLUSD (shown as dollars; RLUSD targets $1). Total = the two chains; a day not confirmed on both is left out, never zero. Source: Blockchain IQ, read from the XRP Ledger and Ethereum.",
+       "kind": "time_series",
+       "data": {
+        "asOf": "2026-12-15",
+        "unit": "usd",
+        "series": [
+         {
+          "name": "XRP Ledger",
+          "points": [
+           {
+            "t": "2026-10-31T00:00:00.000Z",
+            "v": 707358109.94
+           },
+           {
+            "t": "2026-11-04T00:00:00.000Z",
+            "v": 871138460.83
+           },
+           {
+            "t": "2026-11-08T00:00:00.000Z",
+            "v": 878321187.85
+           },
+           {
+            "t": "2026-11-12T00:00:00.000Z",
+            "v": 818566328.45
+           },
+           {
+            "t": "2026-11-16T00:00:00.000Z",
+            "v": 716695008.84
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 768557088.45
+           },
+           {
+            "t": "2026-11-24T00:00:00.000Z",
+            "v": 760664546.01
+           },
+           {
+            "t": "2026-11-29T00:00:00.000Z",
+            "v": 729272563.26
+           },
+           {
+            "t": "2026-12-03T00:00:00.000Z",
+            "v": 718146298.46
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 708322132.72
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 736577124.55
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 738968123.63
+           }
+          ]
+         },
+         {
+          "name": "Ethereum",
+          "points": [
+           {
+            "t": "2026-10-31T00:00:00.000Z",
+            "v": 1709838332.93
+           },
+           {
+            "t": "2026-11-04T00:00:00.000Z",
+            "v": 1726467912.53
+           },
+           {
+            "t": "2026-11-08T00:00:00.000Z",
+            "v": 1796918563.86
+           },
+           {
+            "t": "2026-11-12T00:00:00.000Z",
+            "v": 1855205714.57
+           },
+           {
+            "t": "2026-11-16T00:00:00.000Z",
+            "v": 2044626435.64
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 2089016098.92
+           },
+           {
+            "t": "2026-11-24T00:00:00.000Z",
+            "v": 2028787574.92
+           },
+           {
+            "t": "2026-11-29T00:00:00.000Z",
+            "v": 2061617653.11
+           },
+           {
+            "t": "2026-12-03T00:00:00.000Z",
+            "v": 2062246474.59
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 2063570556.15
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 2180563499.78
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 2156603310.77
+           }
+          ]
+         },
+         {
+          "name": "Total (both chains)",
+          "points": [
+           {
+            "t": "2026-10-31T00:00:00.000Z",
+            "v": 2417196442.88
+           },
+           {
+            "t": "2026-11-04T00:00:00.000Z",
+            "v": 2597606373.36
+           },
+           {
+            "t": "2026-11-08T00:00:00.000Z",
+            "v": 2675239751.71
+           },
+           {
+            "t": "2026-11-12T00:00:00.000Z",
+            "v": 2673772043.02
+           },
+           {
+            "t": "2026-11-16T00:00:00.000Z",
+            "v": 2761321444.48
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 2857573187.37
+           },
+           {
+            "t": "2026-11-24T00:00:00.000Z",
+            "v": 2789452120.93
+           },
+           {
+            "t": "2026-11-29T00:00:00.000Z",
+            "v": 2790890216.37
+           },
+           {
+            "t": "2026-12-03T00:00:00.000Z",
+            "v": 2780392773.05
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 2771892688.87
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 2917140624.33
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 2895571434.4
+           }
+          ]
+         }
+        ]
+       },
+       "sourceView": "rlusd_supply_daily",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "On 26 Oct 2026 the supply of RLUSD, Ripple's dollar stablecoin, was 2.567 billion RLUSD: 994.7 million on the XRP Ledger and 1,572.3 million on Ethereum. A month earlier, on 26 Sep 2026, the total was 2.491 billion (1,100.8 million on the XRP Ledger and 1,390.4 million on Ethereum), on 26 Jul 2026 i"
+      },
+      {
+       "panelSlug": "rlusd-net-issuance",
+       "title": "RLUSD net issuance per day",
+       "subtitle": "The daily change in the two-chain RLUSD total, in RLUSD (shown as dollars): new RLUSD minted minus RLUSD burned and redeemed, last 90 days. A change is drawn only between two consecutive days both chains confirmed. Source: Blockchain IQ, read from the XRP Ledger and Ethereum.",
+       "kind": "time_series",
+       "data": {
+        "asOf": "2026-12-15",
+        "unit": "usd",
+        "series": [
+         {
+          "name": "Net RLUSD issued per day (both chains)",
+          "points": [
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 5178228
+           },
+           {
+            "t": "2026-12-05T00:00:00.000Z",
+            "v": -39738930
+           },
+           {
+            "t": "2026-12-06T00:00:00.000Z",
+            "v": -10702222
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 36762840
+           },
+           {
+            "t": "2026-12-08T00:00:00.000Z",
+            "v": 88968228
+           },
+           {
+            "t": "2026-12-09T00:00:00.000Z",
+            "v": 154255682
+           },
+           {
+            "t": "2026-12-10T00:00:00.000Z",
+            "v": -51599999
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": -46375975
+           },
+           {
+            "t": "2026-12-12T00:00:00.000Z",
+            "v": 0
+           },
+           {
+            "t": "2026-12-13T00:00:00.000Z",
+            "v": 10000000
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": -19609001
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": -11960189
+           }
+          ]
+         }
+        ]
+       },
+       "sourceView": "rlusd_supply_daily",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "In the 90 days to 26 Oct 2026 the two-chain RLUSD total rose by 971.6 million RLUSD: supply rose by 1,000 RLUSD or more on 43 of those days, fell by 1,000 or more on 30, and moved by less than that on 17. The last 30 days added 75.8 million and the last 7 days 164.7 million. The largest one-day incr"
+      },
+      {
+       "panelSlug": "peg-status-now",
+       "title": "Stablecoin peg status today",
+       "subtitle": "How many of the stablecoins on Blockchain IQ's master list hold their peg, are on watch, are off it, have no market data, or could not be assessed that day. Holding means at least 80 percent of the last 90 days within 1 percent of the peg and today within 1 percent. Source: Blockchain IQ's daily peg check.",
+       "kind": "category",
+       "data": {
+        "asOf": "2026-12-16",
+        "bars": [
+         {
+          "label": "Holding the peg",
+          "value": 34,
+          "detail": "of 37 coins on the master list \u00b7 checked 16 Dec 2026"
+         },
+         {
+          "label": "Off the peg",
+          "value": 1,
+          "detail": "APXUSD \u00b7 checked 16 Dec 2026"
+         },
+         {
+          "label": "No market data",
+          "value": 2,
+          "detail": "A7A5, USDTB \u00b7 checked 16 Dec 2026"
+         }
+        ],
+        "unit": "count"
+       },
+       "sourceView": "stablecoin_xcheck_daily",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "On 27 Oct 2026 Blockchain IQ's daily peg check classed 30 of the 37 stablecoins on its master list as holding their peg, one (APXUSD) as off the peg, one (USDTB) as having no market data, and five (A7A5, EURC, EURCV, JPYC and JPYSC) as not assessed that day; no coin was on watch. The check compares "
+      },
+      {
+       "panelSlug": "peg-status-history",
+       "title": "Stablecoin peg status by day",
+       "subtitle": "The same daily count by status since the check began, one point per check date. Source: Blockchain IQ's daily peg check.",
+       "kind": "time_series",
+       "data": {
+        "asOf": "2026-12-16",
+        "unit": "count",
+        "series": [
+         {
+          "name": "Holding the peg",
+          "points": [
+           {
+            "t": "2026-12-05T00:00:00.000Z",
+            "v": 30
+           },
+           {
+            "t": "2026-12-06T00:00:00.000Z",
+            "v": 30
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 30
+           },
+           {
+            "t": "2026-12-08T00:00:00.000Z",
+            "v": 29
+           },
+           {
+            "t": "2026-12-09T00:00:00.000Z",
+            "v": 29
+           },
+           {
+            "t": "2026-12-10T00:00:00.000Z",
+            "v": 33
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 33
+           },
+           {
+            "t": "2026-12-12T00:00:00.000Z",
+            "v": 34
+           },
+           {
+            "t": "2026-12-13T00:00:00.000Z",
+            "v": 34
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 34
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 30
+           },
+           {
+            "t": "2026-12-16T00:00:00.000Z",
+            "v": 34
+           }
+          ]
+         },
+         {
+          "name": "On watch or off the peg",
+          "points": [
+           {
+            "t": "2026-12-05T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-06T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-08T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-09T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-10T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-12T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-13T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-16T00:00:00.000Z",
+            "v": 1
+           }
+          ]
+         },
+         {
+          "name": "No market data",
+          "points": [
+           {
+            "t": "2026-12-05T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-06T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 1
+           },
+           {
+            "t": "2026-12-08T00:00:00.000Z",
+            "v": 3
+           },
+           {
+            "t": "2026-12-09T00:00:00.000Z",
+            "v": 3
+           },
+           {
+            "t": "2026-12-10T00:00:00.000Z",
+            "v": 3
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 3
+           },
+           {
+            "t": "2026-12-12T00:00:00.000Z",
+            "v": 2
+           },
+           {
+            "t": "2026-12-13T00:00:00.000Z",
+            "v": 2
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 2
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 2
+           },
+           {
+            "t": "2026-12-16T00:00:00.000Z",
+            "v": 2
+           }
+          ]
+         },
+         {
+          "name": "Not assessed",
+          "points": [
+           {
+            "t": "2026-12-05T00:00:00.000Z",
+            "v": 5
+           },
+           {
+            "t": "2026-12-06T00:00:00.000Z",
+            "v": 5
+           },
+           {
+            "t": "2026-12-07T00:00:00.000Z",
+            "v": 5
+           },
+           {
+            "t": "2026-12-08T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-12-09T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-12-10T00:00:00.000Z",
+            "v": 0
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 0
+           },
+           {
+            "t": "2026-12-12T00:00:00.000Z",
+            "v": 0
+           },
+           {
+            "t": "2026-12-13T00:00:00.000Z",
+            "v": 0
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 0
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-12-16T00:00:00.000Z",
+            "v": 0
+           }
+          ]
+         }
+        ]
+       },
+       "sourceView": "stablecoin_xcheck_daily",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "Since the check began on 17 Oct 2026 the number of master-list stablecoins holding their peg went from 33 to 30 of 37, the number on watch or off the peg from 2 to 1, the number with no market data stayed at 1, and the number not assessed went from 1 to 5. The euro- and yen-pegged coins EURC, EURCV,"
+      }
+     ]
+    }
+   },
+   "repeatable": true
+  }
+ ]
+}

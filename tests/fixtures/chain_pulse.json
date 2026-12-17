@@ -1,0 +1,159 @@
+{
+ "responses": [
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/network/btc",
+   "requires_headers": [
+    "PAYMENT-SIGNATURE"
+   ],
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "payment-response": "eyJzdWNjZXNzIjp0cnVlLCJ0cmFuc2FjdGlvbiI6IjB4OGI4ZWI4YTk4MjQ4Yjk0OTFkZjkwMDc1Yzc0MTc5ODg2ZTUzMzQ4YWZhOWRmNmU1MjJmODcxODAwMmZjYjRhNyIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsInBheWVyIjoiMHgxOUU3RTM3NkU3QzIxM0I3RTdlN2U0NmNjNzBBNWREMDg2REFmZjJBIn0="
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "metricCount": 4,
+    "data": {
+     "dashboardSlug": "bitcoin-network",
+     "title": "Bitcoin network",
+     "chain": "btc",
+     "metrics": [
+      {
+       "panelSlug": "weekly-transactions",
+       "title": "Transactions per week",
+       "unit": "count",
+       "latest": {
+        "t": "2026-12-14T00:00:00.000Z",
+        "v": 4612338
+       },
+       "prior": {
+        "t": "2026-12-07T00:00:00.000Z",
+        "v": 4781414
+       },
+       "change7dPct": -3.54
+      },
+      {
+       "panelSlug": "active-addresses",
+       "title": "Active addresses",
+       "unit": "count",
+       "latest": {
+        "t": "2026-12-14T00:00:00.000Z",
+        "v": 702113.2857
+       },
+       "prior": {
+        "t": "2026-12-07T00:00:00.000Z",
+        "v": 698974.7143
+       },
+       "change7dPct": 0.45
+      },
+      {
+       "panelSlug": "fees",
+       "title": "Fees",
+       "unit": "BTC",
+       "latest": {
+        "t": "2026-12-14T00:00:00.000Z",
+        "v": 41.2
+       },
+       "prior": {
+        "t": "2026-12-07T00:00:00.000Z",
+        "v": 28.9
+       },
+       "change7dPct": 42.6
+      },
+      {
+       "panelSlug": "value-moved",
+       "title": "Value moved",
+       "unit": "USD",
+       "latest": {
+        "t": "2026-12-14T00:00:00.000Z",
+        "v": 51200000000
+       },
+       "prior": {
+        "t": "2026-12-07T00:00:00.000Z",
+        "v": 58700000000
+       },
+       "change7dPct": -12.8
+      }
+     ],
+     "rankings": [
+      {
+       "panelSlug": "busiest-tokens",
+       "title": "Busiest tokens",
+       "top": [
+        {
+         "label": "USDT",
+         "value": 18200000
+        },
+        {
+         "label": "USDC",
+         "value": 12100000
+        },
+        {
+         "label": "WBTC",
+         "value": 940000
+        }
+       ]
+      }
+     ],
+     "analystReads": {
+      "weekly-transactions": "Weekly transactions have held between 4.5M and 5M since July; no sign of a demand shock either way."
+     },
+     "refreshedAt": "2026-12-16T20:13:21.316Z"
+    }
+   }
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/network/btc",
+   "status": 402,
+   "headers": {
+    "content-type": "application/json",
+    "payment-required": "eyJ4NDAyVmVyc2lvbiI6MiwiZXJyb3IiOiJQYXltZW50IHJlcXVpcmVkIiwicmVzb3VyY2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuYmxvY2tjaGFpbmlxLmNvL2FwaS94NDAyL3YxL25ldHdvcmsvYnRjIiwiZGVzY3JpcHRpb24iOiJPbmUgYmxvY2tjaGFpbidzIGFjdGl2aXR5IGluIG9uZSBjYWxsOiBsYXRlc3Qgd2Vla2x5IHRyYW5zYWN0aW9ucywgYWN0aXZlIGFkZHJlc3NlcyBvciBzZW5kZXJzLCBmZWVzLCBibG9ja3MsIHZhbHVlIG1vdmVkIGFuZCBuZXcgYWNjb3VudHMgd2l0aCA3LWRheSBjaGFuZ2UsIHJhbmtlZCB0YWJsZXMgKGJ1c2llc3QgdG9rZW5zLCB0cmFuc2FjdGlvbiBtaXgpIGFuZCBhbiBhbmFseXN0J3MgcmVhZCBwZXIgbWV0cmljLiBBbnkgb2YgMjEgY2hhaW5zIGJ5IHNsdWcgb3Igc3ltYm9sLCBpbmNsdWRpbmcgQml0Y29pbiwgRXRoZXJldW0sIFNvbGFuYSwgWFJQIExlZGdlciwgQXJiaXRydW0sIFBvbHlnb24sIEF2YWxhbmNoZSwgQk5CLCBUT04sIE5FQVIsIFN0ZWxsYXIgYW5kIFRlem9zLiBGcm9tIHB1YmxpYyBibG9ja2NoYWluIGRhdGEsIHJlZnJlc2hlZCBkYWlseS4gSlNPTiwgbm8gQVBJIGtleS4gJDAuMDMgcGVyIGNhbGwuIEJsb2NrY2hhaW4gSVEuIiwibWltZVR5cGUiOiJhcHBsaWNhdGlvbi9qc29uIiwic2VydmljZU5hbWUiOiJCbG9ja2NoYWluIE5ldHdvcmsgQWN0aXZpdHkiLCJ0YWdzIjpbIm9uLWNoYWluIiwibmV0d29yay1hY3Rpdml0eSIsImFjdGl2ZS1hZGRyZXNzZXMiLCJ0cmFuc2FjdGlvbnMiLCJmZWVzIl19LCJhY2NlcHRzIjpbeyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsImFtb3VudCI6IjMwMDAwIiwiYXNzZXQiOiIweDgzMzU4OWZDRDZlRGI2RTA4ZjRjN0MzMkQ0ZjcxYjU0YmRBMDI5MTMiLCJwYXlUbyI6IjB4NjE3ZEE5MzgzZmJBNjdlODYxMzdCQzQ5MjRiOGI3RTQwMGZCN0M5ZSIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7Im5hbWUiOiJVU0QgQ29pbiIsInZlcnNpb24iOiIyIn19LHsic2NoZW1lIjoiZXhhY3QiLCJuZXR3b3JrIjoic29sYW5hOjVleWt0NFVzRnY4UDhOSmRUUkVwWTF2enFLcVpLdmRwIiwiYW1vdW50IjoiMzAwMDAiLCJhc3NldCI6IkVQakZXZGQ1QXVmcVNTcWVNMnFOMXh6eWJhcEM4RzR3RUdHa1p3eVREdDF2IiwicGF5VG8iOiJISkY4cVFXYmd3SE0zeXpWU25zR0R1cFRhWjJtZnBqd3d5elVmZ3F3dlpVdSIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7ImZlZVBheWVyIjoiQkVOckxvVWJuZHhvTk1VUzVKWEFwR010TnlrTGpGWFhpeE10cER3RFI5U1AifX0seyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJlaXAxNTU6MTM3IiwiYW1vdW50IjoiMzAwMDAiLCJhc3NldCI6IjB4M2M0OTljNTQyY0VGNUUzODExZTExOTJjZTcwZDhjQzAzZDVjMzM1OSIsInBheVRvIjoiMHg2MTdkQTkzODNmYkE2N2U4NjEzN0JDNDkyNGI4YjdFNDAwZkI3QzllIiwibWF4VGltZW91dFNlY29uZHMiOjMwMCwiZXh0cmEiOnsibmFtZSI6IlVTRCBDb2luIiwidmVyc2lvbiI6IjIifX1dLCJleHRlbnNpb25zIjp7ImJhemFhciI6eyJpbmZvIjp7ImlucHV0Ijp7InR5cGUiOiJodHRwIiwicXVlcnlQYXJhbXMiOnt9LCJwYXRoUGFyYW1zIjp7ImNoYWluIjoiYnRjIn0sIm1ldGhvZCI6IkdFVCJ9LCJvdXRwdXQiOnsidHlwZSI6Impzb24iLCJleGFtcGxlIjp7InNvdXJjZSI6IkJsb2NrY2hhaW4gSVEiLCJkaXNjbGFpbWVyIjoiTWFya2V0IGRhdGEgYW5kIGFuYWx5c2lzLCBub3QgaW52ZXN0bWVudCBhZHZpY2UuIiwidGVybXMiOiJodHRwczovL3d3dy5ibG9ja2NoYWluaXEuY28vdGVybXMiLCJtZXRyaWNDb3VudCI6MiwiZGF0YSI6eyJkYXNoYm9hcmRTbHVnIjoiYml0Y29pbi1uZXR3b3JrIiwidGl0bGUiOiJCaXRjb2luIG5ldHdvcmsiLCJjaGFpbiI6ImJ0YyIsIm1ldHJpY3MiOlt7InBhbmVsU2x1ZyI6IndlZWtseS10cmFuc2FjdGlvbnMiLCJ0aXRsZSI6IlRyYW5zYWN0aW9ucyBwZXIgd2VlayIsInVuaXQiOiJjb3VudCIsImxhdGVzdCI6eyJ0IjoiMjAyNi0xMC0wMVQwMDowMDowMC4wMDBaIiwidiI6NDYxMjMzOH0sInByaW9yIjp7InQiOiIyMDI2LTA5LTI0VDAwOjAwOjAwLjAwMFoiLCJ2Ijo0NzgxNDE0fSwiY2hhbmdlN2RQY3QiOi0zLjU0fSx7InBhbmVsU2x1ZyI6ImFjdGl2ZS1hZGRyZXNzZXMiLCJ0aXRsZSI6IkFjdGl2ZSBhZGRyZXNzZXMiLCJ1bml0IjoiY291bnQiLCJsYXRlc3QiOnsidCI6IjIwMjYtMTAtMDFUMDA6MDA6MDAuMDAwWiIsInYiOjcwMjExMy4yODU3fSwicHJpb3IiOnsidCI6IjIwMjYtMDktMjRUMDA6MDA6MDAuMDAwWiIsInYiOjY5ODk3NC43MTQzfSwiY2hhbmdlN2RQY3QiOjAuNDV9XSwicmFua2luZ3MiOltdLCJhbmFseXN0UmVhZHMiOnsid2Vla2x5LXRyYW5zYWN0aW9ucyI6IldlZWtseSB0cmFuc2FjdGlvbnMgaGF2ZSBoZWxkIGJldHdlZW4gNC41TSBhbmQgNU0gc2luY2UgSnVseTsgbm8gc2lnbiBvZiBhIGRlbWFuZCBzaG9jayBlaXRoZXIgd2F5LiJ9LCJyZWZyZXNoZWRBdCI6IjIwMjYtMTAtMDlUMjA6MTM6MjEuMzE2WiJ9fX19LCJzY2hlbWEiOnsiJHNjaGVtYSI6Imh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiaW5wdXQiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsidHlwZSI6eyJ0eXBlIjoic3RyaW5nIiwiY29uc3QiOiJodHRwIn0sIm1ldGhvZCI6eyJ0eXBlIjoic3RyaW5nIiwiZW51bSI6WyJHRVQiXX0sInF1ZXJ5UGFyYW1zIjp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7fX0sInBhdGhQYXJhbXMiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiY2hhaW4iOnsidHlwZSI6InN0cmluZyIsImVudW0iOlsiYXB0b3MtbmV0d29yayIsImFyYml0cnVtLW5ldHdvcmsiLCJhdmFsYW5jaGUtbmV0d29yayIsImJpdGNvaW4tbmV0d29yayIsImJuYi1uZXR3b3JrIiwiY3Jvbm9zLW5ldHdvcmsiLCJldGhlcmV1bS1uZXR3b3JrIiwiZmFudG9tLW5ldHdvcmsiLCJpbmplY3RpdmUtbmV0d29yayIsIm1hbnRsZS1uZXR3b3JrIiwibmVhci1uZXR3b3JrIiwib3B0aW1pc20tbmV0d29yayIsInBvbHlnb24tbmV0d29yayIsInByb3ZlbmFuY2UtbmV0d29yayIsInNvbGFuYS1uZXR3b3JrIiwic3RlbGxhci1uZXR3b3JrIiwic3VpLW5ldHdvcmsiLCJ0ZXpvcy1uZXR3b3JrIiwidG9uLW5ldHdvcmsiLCJ0cm9uLW5ldHdvcmsiLCJ4cnAtbGVkZ2VyIl0sImRlc2NyaXB0aW9uIjoiTmV0d29yayBkYXNoYm9hcmQgc2x1Zzsgc3ltYm9scyBzdWNoIGFzIGJ0YywgZXRoLCBzb2wsIHhycCBhcmUgYWxzbyBhY2NlcHRlZCJ9fSwicmVxdWlyZWQiOlsiY2hhaW4iXX19LCJyZXF1aXJlZCI6WyJ0eXBlIiwibWV0aG9kIl0sImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZX0sIm91dHB1dCI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJ0eXBlIjp7InR5cGUiOiJzdHJpbmcifSwiZXhhbXBsZSI6eyJ0eXBlIjoib2JqZWN0In19LCJyZXF1aXJlZCI6WyJ0eXBlIl19fSwicmVxdWlyZWQiOlsiaW5wdXQiXX0sInJvdXRlVGVtcGxhdGUiOiIvYXBpL3g0MDIvdjEvbmV0d29yay86Y2hhaW4ifX19"
+   },
+   "body": {
+    "error": "Payment required. Pay the PAYMENT-REQUIRED header with an x402 client and retry.",
+    "catalog": "https://www.blockchainiq.co/api/x402/v1",
+    "price": "$0.03"
+   },
+   "repeatable": true
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/sample",
+   "status": 200,
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "note": "Free sample. Paid resources require x402 payment \u2014 see /api/x402/v1.",
+    "credit": "Source: AWS Public Blockchain Data (Bitcoin), https://registry.opendata.aws/aws-public-blockchain/, aggregated by Blockchain IQ.",
+    "data": {
+     "chain": "btc",
+     "dashboardSlug": "bitcoin-network",
+     "title": "Bitcoin Network",
+     "asOf": "2026-12-15",
+     "transactions": {
+      "value": 575522,
+      "unit": "count",
+      "basis": "total for the UTC day; confirmed transactions, coinbase included"
+     },
+     "activeAddresses": {
+      "value": 697438,
+      "unit": "count",
+      "basis": "distinct addresses in any input or output during the UTC day"
+     },
+     "fees": {
+      "value": 3.14696911,
+      "unit": "BTC",
+      "basis": "total for the UTC day; fees paid to miners, the block subsidy is not included"
+     },
+     "refreshedAt": "2026-12-17T00:05:51.842Z"
+    }
+   },
+   "repeatable": true
+  }
+ ]
+}

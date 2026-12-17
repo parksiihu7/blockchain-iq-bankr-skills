@@ -1,0 +1,735 @@
+{
+ "note": "Recorded shapes: live 402 challenge, catalog example body, test settlement.",
+ "responses": [
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/brief",
+   "requires_headers": [
+    "PAYMENT-SIGNATURE"
+   ],
+   "status": 200,
+   "headers": {
+    "content-type": "application/json",
+    "payment-response": "eyJzdWNjZXNzIjp0cnVlLCJ0cmFuc2FjdGlvbiI6IjB4MjZlZWRlYWYzZWFlYjAwYjEwYzY2MjlhOWEzYmEyOGI2OWE0MWYzYzYxYjMwODcwOTU2MDk5YzdiNzFkZmI2MyIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsInBheWVyIjoiMHgxOUU3RTM3NkU3QzIxM0I3RTdlN2U0NmNjNzBBNWREMDg2REFmZjJBIn0="
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "flagCount": 1,
+    "eventCount": 2,
+    "data": {
+     "asOf": "2026-10-10T07:10:24.000Z",
+     "coins": [
+      {
+       "coinId": "bitcoin",
+       "symbol": "btc",
+       "price": 82655,
+       "change24h": -1.42,
+       "change7d": -4.1,
+       "change30d": -8.7,
+       "marketCapRank": 1,
+       "priceSource": "biq"
+      },
+      {
+       "coinId": "ethereum",
+       "symbol": "eth",
+       "price": 2874.11,
+       "change24h": -2.05,
+       "change7d": -6.32,
+       "change30d": -11.4,
+       "marketCapRank": 2,
+       "priceSource": "biq"
+      },
+      {
+       "coinId": "solana",
+       "symbol": "sol",
+       "price": 128.66,
+       "change24h": -3.31,
+       "change7d": -9.77,
+       "change30d": -18.2,
+       "marketCapRank": 6,
+       "priceSource": "biq"
+      },
+      {
+       "coinId": "xrp",
+       "symbol": "xrp",
+       "price": 1.912,
+       "change24h": 0.44,
+       "change7d": -2.15,
+       "change30d": -5.02,
+       "marketCapRank": 5,
+       "priceSource": "biq"
+      }
+     ],
+     "events": [
+      {
+       "date": "2026-12-18",
+       "time": "08:30",
+       "title": "Producer Price Index (PPI)",
+       "category": "Macro",
+       "importance": 3
+      },
+      {
+       "date": "2026-12-19",
+       "time": "14:00",
+       "title": "FOMC rate decision",
+       "category": "Monetary",
+       "importance": 3
+      }
+     ],
+     "flags": [
+      "2 high-importance events in the next 48h: Producer Price Index (PPI) (2026-12-18 08:30 ET), FOMC rate decision (2026-12-19 14:00 ET)"
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/brief",
+   "status": 402,
+   "headers": {
+    "content-type": "application/json",
+    "payment-required": "eyJ4NDAyVmVyc2lvbiI6MiwiZXJyb3IiOiJQYXltZW50IHJlcXVpcmVkIiwicmVzb3VyY2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuYmxvY2tjaGFpbmlxLmNvL2FwaS94NDAyL3YxL2JyaWVmIiwiZGVzY3JpcHRpb24iOiJNYXJrZXQgYnJpZWYgaW4gb25lIHBhcmFtZXRlci1mcmVlIGNhbGw6IEJUQywgRVRILCBTT0wgYW5kIFhSUCBvbiBCbG9ja2NoYWluIElRJ3Mgb3duIEJJUSBQcmljZSwgd2l0aCAyNGgsIDdkIGFuZCAzMGQgbW92ZXMgYW5kIHJhbmssIHNjaGVkdWxlZCBtYWNybyBhbmQgY3J5cHRvIGV2ZW50cyBpbiB0aGUgbmV4dCA0OCBob3VycywgYW5kIHNob3J0IHJpc2sgZmxhZ3MuIFVzZSBhcyB0aGUgb3BlbmluZyBjYWxsIG9mIGEgdHJhZGluZywgcG9ydGZvbGlvIG9yIHJlc2VhcmNoIGFnZW50IGxvb3AuIFJlZnJlc2hlZCBldmVyeSBtaW51dGUuIEpTT04sIG5vIEFQSSBrZXkuICQwLjAxIHBlciBjYWxsLiBCbG9ja2NoYWluIElRLiIsIm1pbWVUeXBlIjoiYXBwbGljYXRpb24vanNvbiIsInNlcnZpY2VOYW1lIjoiQ3J5cHRvIE1hcmtldCBCcmllZiBmb3IgQWdlbnRzIiwidGFncyI6WyJjcnlwdG8iLCJtYXJrZXQtYnJpZWYiLCJldmVudC1yaXNrIiwibWFjcm8iLCJ0cmFkaW5nIl19LCJhY2NlcHRzIjpbeyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJlaXAxNTU6ODQ1MyIsImFtb3VudCI6IjEwMDAwIiwiYXNzZXQiOiIweDgzMzU4OWZDRDZlRGI2RTA4ZjRjN0MzMkQ0ZjcxYjU0YmRBMDI5MTMiLCJwYXlUbyI6IjB4NjE3ZEE5MzgzZmJBNjdlODYxMzdCQzQ5MjRiOGI3RTQwMGZCN0M5ZSIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7Im5hbWUiOiJVU0QgQ29pbiIsInZlcnNpb24iOiIyIn19LHsic2NoZW1lIjoiZXhhY3QiLCJuZXR3b3JrIjoic29sYW5hOjVleWt0NFVzRnY4UDhOSmRUUkVwWTF2enFLcVpLdmRwIiwiYW1vdW50IjoiMTAwMDAiLCJhc3NldCI6IkVQakZXZGQ1QXVmcVNTcWVNMnFOMXh6eWJhcEM4RzR3RUdHa1p3eVREdDF2IiwicGF5VG8iOiJISkY4cVFXYmd3SE0zeXpWU25zR0R1cFRhWjJtZnBqd3d5elVmZ3F3dlpVdSIsIm1heFRpbWVvdXRTZWNvbmRzIjozMDAsImV4dHJhIjp7ImZlZVBheWVyIjoiQkVOckxvVWJuZHhvTk1VUzVKWEFwR010TnlrTGpGWFhpeE10cER3RFI5U1AifX0seyJzY2hlbWUiOiJleGFjdCIsIm5ldHdvcmsiOiJlaXAxNTU6MTM3IiwiYW1vdW50IjoiMTAwMDAiLCJhc3NldCI6IjB4M2M0OTljNTQyY0VGNUUzODExZTExOTJjZTcwZDhjQzAzZDVjMzM1OSIsInBheVRvIjoiMHg2MTdkQTkzODNmYkE2N2U4NjEzN0JDNDkyNGI4YjdFNDAwZkI3QzllIiwibWF4VGltZW91dFNlY29uZHMiOjMwMCwiZXh0cmEiOnsibmFtZSI6IlVTRCBDb2luIiwidmVyc2lvbiI6IjIifX1dLCJleHRlbnNpb25zIjp7ImJhemFhciI6eyJpbmZvIjp7ImlucHV0Ijp7InR5cGUiOiJodHRwIiwicXVlcnlQYXJhbXMiOnt9LCJtZXRob2QiOiJHRVQifSwib3V0cHV0Ijp7InR5cGUiOiJqc29uIiwiZXhhbXBsZSI6eyJzb3VyY2UiOiJCbG9ja2NoYWluIElRIiwiZGlzY2xhaW1lciI6Ik1hcmtldCBkYXRhIGFuZCBhbmFseXNpcywgbm90IGludmVzdG1lbnQgYWR2aWNlLiIsInRlcm1zIjoiaHR0cHM6Ly93d3cuYmxvY2tjaGFpbmlxLmNvL3Rlcm1zIiwiZmxhZ0NvdW50IjoxLCJldmVudENvdW50IjoxLCJkYXRhIjp7ImFzT2YiOiIyMDI2LTEwLTEwVDA3OjEwOjI0LjAwMFoiLCJjb2lucyI6W3siY29pbklkIjoiYml0Y29pbiIsInN5bWJvbCI6ImJ0YyIsInByaWNlIjo4MjY1NSwiY2hhbmdlMjRoIjowLjIxLCJjaGFuZ2U3ZCI6LTQuMSwiY2hhbmdlMzBkIjotOC43LCJtYXJrZXRDYXBSYW5rIjoxLCJwcmljZVNvdXJjZSI6ImJpcSJ9XSwiZXZlbnRzIjpbeyJkYXRlIjoiMjAyNi0xMC0xMCIsInRpbWUiOiIwODozMCIsInRpdGxlIjoiUHJvZHVjZXIgUHJpY2UgSW5kZXggKFBQSSkiLCJjYXRlZ29yeSI6Ik1hY3JvIiwiaW1wb3J0YW5jZSI6M31dLCJmbGFncyI6WyIxIGhpZ2gtaW1wb3J0YW5jZSBldmVudCBpbiB0aGUgbmV4dCA0OGg6IFByb2R1Y2VyIFByaWNlIEluZGV4IChQUEkpICgyMDI2LTEwLTEwIDA4OjMwIEVUKSJdfX19fSwic2NoZW1hIjp7IiRzY2hlbWEiOiJodHRwczovL2pzb24tc2NoZW1hLm9yZy9kcmFmdC8yMDIwLTEyL3NjaGVtYSIsInR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImlucHV0Ijp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7InR5cGUiOnsidHlwZSI6InN0cmluZyIsImNvbnN0IjoiaHR0cCJ9LCJtZXRob2QiOnsidHlwZSI6InN0cmluZyIsImVudW0iOlsiR0VUIl19LCJxdWVyeVBhcmFtcyI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6e319fSwicmVxdWlyZWQiOlsidHlwZSIsIm1ldGhvZCJdLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2V9LCJvdXRwdXQiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsidHlwZSI6eyJ0eXBlIjoic3RyaW5nIn0sImV4YW1wbGUiOnsidHlwZSI6Im9iamVjdCJ9fSwicmVxdWlyZWQiOlsidHlwZSJdfX0sInJlcXVpcmVkIjpbImlucHV0Il19fX19"
+   },
+   "body": {
+    "error": "Payment required. Pay the PAYMENT-REQUIRED header with an x402 client and retry.",
+    "catalog": "https://www.blockchainiq.co/api/x402/v1",
+    "price": "$0.01"
+   },
+   "repeatable": true
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/sample",
+   "status": 200,
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "note": "Free sample. Paid resources require x402 payment \u2014 see /api/x402/v1.",
+    "credit": "Source: AWS Public Blockchain Data (Bitcoin), https://registry.opendata.aws/aws-public-blockchain/, aggregated by Blockchain IQ.",
+    "data": {
+     "chain": "btc",
+     "dashboardSlug": "bitcoin-network",
+     "title": "Bitcoin Network",
+     "asOf": "2026-12-15",
+     "transactions": {
+      "value": 575522,
+      "unit": "count",
+      "basis": "total for the UTC day; confirmed transactions, coinbase included"
+     },
+     "activeAddresses": {
+      "value": 697438,
+      "unit": "count",
+      "basis": "distinct addresses in any input or output during the UTC day"
+     },
+     "fees": {
+      "value": 3.14696911,
+      "unit": "BTC",
+      "basis": "total for the UTC day; fees paid to miners, the block subsidy is not included"
+     },
+     "refreshedAt": "2026-12-17T00:05:51.842Z"
+    }
+   },
+   "repeatable": true
+  },
+  {
+   "url": "https://www.blockchainiq.co/api/x402/v1/free/dashboards/macro-and-rates",
+   "status": 200,
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "source": "Blockchain IQ",
+    "disclaimer": "Market data and analysis, not investment advice.",
+    "terms": "https://www.blockchainiq.co/terms",
+    "panelCount": 4,
+    "data": {
+     "dashboard": {
+      "slug": "macro-and-rates",
+      "title": "Macro and Rates",
+      "blurb": "The rates and macro backdrop for crypto, from published government and central-bank sources only: the Fed's policy-rate corridor and the repo market, the Treasury yield curve now against three and twelve months ago, inflation, jobs, federal debt and deficits, and the Fed's balance sheet. Federal Reserve Bank of New York, Federal Reserve Board, Bureau of Labor Statistics, Bureau of Economic Analysis and US Treasury data.",
+      "free": true,
+      "attribution": "Sources: Federal Reserve Bank of New York; Board of Governors of the Federal Reserve System (H.15, H.4.1); U.S. Bureau of Labor Statistics; U.S. Bureau of Economic Analysis; U.S. Employment and Training Administration, retrieved from FRED, Federal Reserve Bank of St. Louis; U.S. Department of the Treasury, Bureau of the Fiscal Service (Fiscal Data). This product uses the FRED API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. \u00a9 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org. The New York Fed reference rates and related data are subject to the Terms of Use posted at newyorkfed.org; the New York Fed is not responsible for publication of them by Blockchain IQ, does not sanction or endorse any particular republication, and has no liability for your use. Free: Blockchain IQ asks nothing in exchange."
+     },
+     "panels": [
+      {
+       "panelSlug": "policy-rate-corridor",
+       "title": "Policy rate corridor",
+       "subtitle": "The Fed's federal funds target range with the effective federal funds rate and the Secured Overnight Financing Rate (SOFR), two years, last reading of each week. Source: Federal Reserve Bank of New York.",
+       "kind": "time_series",
+       "data": {
+        "asOf": "2026-12-15",
+        "unit": "percent",
+        "series": [
+         {
+          "name": "Target range, upper bound",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 4.25
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 4.25
+           }
+          ]
+         },
+         {
+          "name": "Target range, lower bound",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 3.75
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 4
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 4
+           }
+          ]
+         },
+         {
+          "name": "Effective federal funds rate",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 3.89
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 4.14
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 4.14
+           }
+          ]
+         },
+         {
+          "name": "SOFR",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 3.87
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 3.88
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 3.92
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 3.95
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 3.89
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 3.9
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 3.92
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 3.98
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 3.91
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 4.13
+           },
+           {
+            "t": "2026-12-15T00:00:00.000Z",
+            "v": 4.2
+           }
+          ]
+         }
+        ]
+       },
+       "sourceView": "macro_obs",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "The Federal Reserve's target range for the federal funds rate was 3.75 to 4.00 percent on 26 Oct 2026. On that day the effective federal funds rate, what banks paid on overnight unsecured loans, was 3.88 percent, and the Secured Overnight Financing Rate (SOFR), the rate on overnight loans backed by "
+      },
+      {
+       "panelSlug": "treasury-yield-curve",
+       "title": "Treasury yield curve now and earlier",
+       "subtitle": "Constant-maturity Treasury yields from one month to thirty years on the latest day every maturity has a reading; each bar's line shows the same maturity three (3 mo) and twelve (12 mo) months earlier. Source: Board of Governors of the Federal Reserve System (H.15), via FRED, Federal Reserve Bank of St. Louis.",
+       "kind": "category",
+       "data": {
+        "asOf": "2026-12-14",
+        "bars": [
+         {
+          "label": "1-month Treasury",
+          "value": 4.29,
+          "detail": "3 mo ago 3.94% \u00b7 12 mo ago 3.76% \u00b7 14 Dec 2026"
+         },
+         {
+          "label": "3-month Treasury",
+          "value": 4.39,
+          "detail": "3 mo ago 4.11% \u00b7 12 mo ago 3.63% \u00b7 14 Dec 2026"
+         },
+         {
+          "label": "2-year Treasury",
+          "value": 4.72,
+          "detail": "3 mo ago 4.65% \u00b7 12 mo ago 3.52% \u00b7 14 Dec 2026"
+         },
+         {
+          "label": "5-year Treasury",
+          "value": 4.7,
+          "detail": "3 mo ago 4.80% \u00b7 12 mo ago 3.75% \u00b7 14 Dec 2026"
+         },
+         {
+          "label": "7-year Treasury",
+          "value": 4.76,
+          "detail": "3 mo ago 4.88% \u00b7 12 mo ago 3.95% \u00b7 14 Dec 2026"
+         },
+         {
+          "label": "10-year Treasury",
+          "value": 4.86,
+          "detail": "3 mo ago 4.97% \u00b7 12 mo ago 4.19% \u00b7 14 Dec 2026"
+         },
+         {
+          "label": "30-year Treasury",
+          "value": 5.24,
+          "detail": "3 mo ago 5.34% \u00b7 12 mo ago 4.85% \u00b7 14 Dec 2026"
+         }
+        ],
+        "unit": "percent"
+       },
+       "sourceView": "macro_obs",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "On 23 Oct 2026 the constant-maturity Treasury yield was 4.11 percent at one month, 4.22 at three months, 4.69 at two years, 4.82 at five years, 4.89 at seven years, 5.00 at ten years and 5.33 at thirty years, so yields rose with maturity at every point shown. Three months earlier, on 23 Jul 2026, th"
+      },
+      {
+       "panelSlug": "yield-curve-spreads",
+       "title": "Yield curve spreads",
+       "subtitle": "The 10-year Treasury yield minus the 2-year and minus the 3-month yield, in percentage points, computed from the daily yields; three years, last reading of each week. Below zero the curve is inverted. Source: Board of Governors of the Federal Reserve System (H.15), via FRED, Federal Reserve Bank of St. Louis.",
+       "kind": "time_series",
+       "data": {
+        "asOf": "2026-12-14",
+        "unit": "percent",
+        "series": [
+         {
+          "name": "10-year minus 2-year",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 0.45
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 0.44
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 0.35
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 0.31
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 0.38
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 0.35
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 0.27
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 0.29
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 0.25
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 0.22
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 0.14
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 0.14
+           }
+          ]
+         },
+         {
+          "name": "10-year minus 3-month",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 1.09
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 0.99
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 0.83
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 0.78
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 0.78
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 0.67
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 0.83
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 0.6
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 0.59
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 0.67
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 0.51
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 0.47
+           }
+          ]
+         }
+        ]
+       },
+       "sourceView": "macro_obs",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "On 23 Oct 2026 the ten-year Treasury yield was 0.31 percentage points above the two-year yield and 0.78 percentage points above the three-month yield, so the curve was not inverted on either measure. A spread is the difference between two yields. It is computed here from the daily H.15 yields on the"
+      },
+      {
+       "panelSlug": "real-and-nominal-10y",
+       "title": "Ten-year nominal and real yield",
+       "subtitle": "The 10-year Treasury yield, the 10-year inflation-protected (TIPS) real yield, and their difference, which is the inflation compensation priced into 10-year Treasuries; two years, last reading of each week. Source: Board of Governors of the Federal Reserve System (H.15), via FRED, Federal Reserve Bank of St. Louis.",
+       "kind": "time_series",
+       "data": {
+        "asOf": "2026-12-14",
+        "unit": "percent",
+        "series": [
+         {
+          "name": "10-year Treasury yield",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 5.28
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 5.24
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 5.09
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 5
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 4.94
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 4.86
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 5.15
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 4.92
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 4.94
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 5.01
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 4.88
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 4.86
+           }
+          ]
+         },
+         {
+          "name": "10-year TIPS real yield",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 2.92
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 2.91
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 2.74
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 2.66
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 2.6
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 2.63
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 2.91
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 2.77
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 2.79
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 2.9
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 2.79
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 2.78
+           }
+          ]
+         },
+         {
+          "name": "Nominal minus real (computed)",
+          "points": [
+           {
+            "t": "2026-10-02T00:00:00.000Z",
+            "v": 2.36
+           },
+           {
+            "t": "2026-10-09T00:00:00.000Z",
+            "v": 2.33
+           },
+           {
+            "t": "2026-10-16T00:00:00.000Z",
+            "v": 2.35
+           },
+           {
+            "t": "2026-10-23T00:00:00.000Z",
+            "v": 2.34
+           },
+           {
+            "t": "2026-10-30T00:00:00.000Z",
+            "v": 2.34
+           },
+           {
+            "t": "2026-11-06T00:00:00.000Z",
+            "v": 2.23
+           },
+           {
+            "t": "2026-11-13T00:00:00.000Z",
+            "v": 2.24
+           },
+           {
+            "t": "2026-11-20T00:00:00.000Z",
+            "v": 2.15
+           },
+           {
+            "t": "2026-11-27T00:00:00.000Z",
+            "v": 2.15
+           },
+           {
+            "t": "2026-12-04T00:00:00.000Z",
+            "v": 2.11
+           },
+           {
+            "t": "2026-12-11T00:00:00.000Z",
+            "v": 2.09
+           },
+           {
+            "t": "2026-12-14T00:00:00.000Z",
+            "v": 2.08
+           }
+          ]
+         }
+        ]
+       },
+       "sourceView": "macro_obs",
+       "refreshedAt": "2026-12-16T17:00:18.381+00:00",
+       "analyst_read": "On 23 Oct 2026 the ten-year Treasury yield was 5.00 percent, and the yield on the ten-year Treasury Inflation-Protected Security (TIPS), which is the return after inflation, was 2.66 percent. Their difference, 2.34 percentage points, is the inflation compensation priced into ten-year Treasuries: the"
+      }
+     ]
+    }
+   },
+   "repeatable": true
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "slug": "biq-event-radar",
+  "provider": "BIQ x402 skills",
+  "providerUrl": "https://www.blockchainiq.co/api/x402/v1",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "event_radar.py",
+    "language": "python",
+    "code": "python3 skills/biq-event-radar/scripts/event_radar.py --days 7 --min-importance 2"
+  },
+  "setup": [
+    "Clone the repository and read README.md",
+    "python3 tests/run_tests.py  (offline)",
+    "BIQ_PRIVATE_KEY in .env for the $0.05 paid calendar",
+    "python3 skills/biq-event-radar/scripts/event_radar.py --free-only  (backdrop only, $0)"
+  ],
+  "install": {
+    "type": "external",
+    "provider": "BIQ x402 skills",
+    "command": "install the biq-event-radar skill from https://github.com/parksiihu7/blockchain-iq-bankr-skills/tree/main/skills/biq-event-radar",
+    "reference": null
+  }
+}
