@@ -7,7 +7,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
@@ -30,3 +30,4 @@ jobs:
           python3 bin/biq sample > /dev/null
           python3 bin/biq probe brief
           python3 bin/biq doctor
+
